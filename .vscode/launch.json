@@ -1,0 +1,26 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Publish to Test",
+      "request": "launch",  
+      "type": "al",
+      "environmentType": "Sandbox",
+      //TANAKOO
+      "tenant": "79e38c84-78f3-4242-b6ee-02132088174d",
+      "environmentName": "Demo",
+      //FORTUNE
+      // "tenant": "8e9a0b92-45db-4fc1-8f0d-d2823b2cadd7",
+      // "environmentName": "TEST",
+      "application": "businesscentral.dynamics.com",
+      "authentication": "AAD",
+      "startupObjectId": 22,
+      "startupObjectType": "Page",
+      "breakOnError": true,
+      "launchBrowser": true,
+      "enableLongRunningSqlStatements": true,
+      "enableSqlInformationDebugger": true,
+      "schemaUpdateMode": "ForceSync"
+    }
+  ]
+}
